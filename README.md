@@ -1,15 +1,36 @@
-# Data Cleaning & Preparation
+# Data Analytics Projects
 
-## Project Objective
+## Project 1 – Data Cleaning & Preparation
+
+### Objective
 Cleaned a raw dataset by:
-- Identifying missing values
-- Checking for duplicate records
-- Verifying data formats
-- Checking text fields for extra spaces
-- Validating TotalPrice using Quantity × UnitPrice
+- Removing duplicate records
+- Handling missing values
+- Standardizing text
+- Verifying data types
+- Validating TotalPrice
 
-## Tools Used
+---
+
+## Project 2 – Exploratory Data Analysis (EDA)
+
+### Objective
+Analyzed the cleaned dataset to identify patterns, trends, and distributions.
+
+### Tasks Performed
+- Calculated Mean, Median, Count, Min, Max, and Standard Deviation
+- Created a Monthly Sales Trend line chart
+- Checked for outliers
+- Summarized business insights
+
+### Key Observations
+- Sales fluctuate across different months.
+- Highest sales occurred in June 2024.
+- No significant outliers were detected.
+- Dataset is clean and ready for dashboard creation.
+
+### Tools Used
 - Microsoft Excel
-
-## Files
-- Dataset for Data Analytics.xlsx (Cleaned Dataset)
+- Pivot Tables
+- Line Charts
+- Descriptive Statistics
